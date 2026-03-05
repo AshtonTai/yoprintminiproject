@@ -1,0 +1,221 @@
+body {
+    background-color: #f8f9fa;
+    padding: 2rem 0;
+}
+.upload-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+.table-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 1.5rem;
+}
+.status-badge {
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+.status-pending { background-color: #fff3cd; color: #856404; }
+.status-processing { background-color: #cce5ff; color: #004085; }
+.status-completed { background-color: #d4edda; color: #155724; }
+.status-failed { background-color: #f8d7da; color: #721c24; }
+
+.file-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.file-input-wrapper input[type="file"] {
+    flex: 1;
+}
+.table thead th {
+    font-weight: 600;
+    color: #495057;
+    border-top: none;
+}
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #6c757d;
+}
+
+.upload-section {
+    border: 2px solid #1a3a5c;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #4576c1 0%, #7ba2da 100%);
+    border-radius: 8px;
+}
+
+.upload-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.file-input-area {
+    flex: 1;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px dashed rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.file-input-area:hover,
+.file-input-area.dragover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+.file-input-text {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.btn-upload {
+    padding: 0.85rem 1.75rem;
+    background: #ffffff;
+    color: #1a3a5c;
+    border: 2px solid #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.btn-upload:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.btn-upload:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+.btn-upload:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.table-section {
+    border: 2px solid #1a3a5c;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-top: 2rem;
+}
+
+.uploads-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.uploads-table thead {
+    background: linear-gradient(135deg, #90cdf4 0%, #63b3ed 100%);
+    border-bottom: 2px solid #1a3a5c;
+}
+
+.uploads-table th,
+.uploads-table td {
+    padding: 1rem 1.25rem;
+    text-align: left;
+    border-right: 1px solid #bee3f8;
+}
+
+.uploads-table th:last-child,
+.uploads-table td:last-child {
+    border-right: none;
+}
+
+.uploads-table th {
+    font-weight: 700;
+    color: #1a3a5c;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+
+.sortable:hover {
+    background: #7fbff0;
+}
+
+.sort-icon {
+    margin-left: 0.5rem;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.uploads-table tbody tr:nth-child(odd) {
+    background: #ebf8ff;
+}
+
+.uploads-table tbody tr:nth-child(even) {
+    background: #cfe6f7;
+}
+
+.uploads-table tbody tr:hover {
+    background: #90cdf4;
+    transition: background 0.2s;
+}
+
+.uploads-table td {
+    color: #1a3a5c;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #bee3f8;
+}
+
+.time-cell {
+    font-weight: 500;
+}
+
+.relative-time {
+    color: #4a6fa5;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.status-pending {
+    color: #b7791f;
+    font-weight: 600;
+}
+.status-processing {
+    color: #2c5282;
+    font-weight: 600;
+}
+.status-completed {
+    color: #276749;
+    font-weight: 600;
+}
+.status-failed {
+    color: #c53030;
+    font-weight: 600;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #4a6fa5;
+    background: #ebf8ff;
+    font-size: 1rem;
+}
+
